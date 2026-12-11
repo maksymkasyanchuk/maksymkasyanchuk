@@ -79,7 +79,7 @@
 ### 📫 Connect With Me
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-kasianchuk-01a19a2a9/)
-[![X](https://img.shields.io/badge/X-KasyanchukMaks-000000?style=flat-square&logo=x&logoColor=white)]
+[![X](https://img.shields.io/badge/X-KasyanchukMaks-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/KasyanchukMaks)
  
 <div align="center">
  
