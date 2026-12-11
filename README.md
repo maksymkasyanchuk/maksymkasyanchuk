@@ -53,10 +53,10 @@
  
 <div align="center">
  
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=encodedq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=encodedq&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=maksymkasyanchuk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maksymkasyanchuk&layout=compact&theme=tokyonight&hide_border=true" />
  
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=encodedq&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=maksymkasyanchuk&theme=tokyonight&hide_border=true" />
  
 </div>
  
@@ -64,7 +64,7 @@
 <summary>🏆 GitHub Trophies</summary>
 <br>
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=encodedq&theme=tokyonight&no-frame=true&row=1&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=maksymkasyanchuk&theme=tokyonight&no-frame=true&row=1&column=7" />
 </div>
 </details>
  
