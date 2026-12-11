@@ -1,67 +1,89 @@
-<h1 align="center">Hi, I'm Maksym Kasianchuk 👋</h1>
-
-<p align="center">
-  <b>Salesforce Software Engineer @ EPAM</b> · CS Student @ European University (Lviv) · Learning Swift & Apple Platform Development
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/maksim-kasyanchuk-01a19a2a9/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/KasyanchukMaks">
-    <img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"/>
-  </a>
-</p>
-
+<div align="center">
+ 
+# Hi, I'm Maksym 👋
+ 
+### Computer Science Student · Systems & Infrastructure · Apple Ecosystem
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-kasianchuk-01a19a2a9/)
+[![Location](https://img.shields.io/badge/Based_in-Lviv%2C_Ukraine-ffd700?style=for-the-badge)](#)
+ 
+</div>
+ 
 ---
-
-### About Me
-
-I'm a Salesforce Software Engineer at **EPAM**, with ~2 years of commercial experience building on the Salesforce platform. Before that, I worked as a Salesforce Developer at Redtag. I'm currently finishing a Computer Science degree at the Lviv branch of European University (2023–2027).
-
-Right now I'm expanding beyond Salesforce into **Apple ecosystem development** — learning Swift and the low-level side of the ecosystem, with the long-term goal of building software people actually use at scale. I also like to build Apps with SwiftUI combining them with low-level capabilities
-
-### What I Work With
-
-**Salesforce Ecosystem**
-<p>
-  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce"/>
-  <img src="https://img.shields.io/badge/Apex-informational?style=flat" alt="Apex"/>
-  <img src="https://img.shields.io/badge/LWC-informational?style=flat" alt="Lightning Web Components"/>
-  <img src="https://img.shields.io/badge/SOQL-informational?style=flat" alt="SOQL"/>
-</p>
-
-**Web & Tooling**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white" alt="Xcode"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white" alt="macOS"/>
-</p>
-
-**Currently Learning**
-<p>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Apple%20Platforms-000000?style=flat&logo=apple&logoColor=white" alt="Apple Platforms"/>
-</p>
-
-### Certifications
-
-- Salesforce Platform Administrator
-- Salesforce Platform Developer I
-- Salesforce Platform Developer II
-- Salesforce Agentforce Specialist
-
-### Vision
-
-I see code as a craft which goes hand-to-hand with an art. The best solutions are made by the obsessed ones, who is likely to be so delusional that their software becomes just a piece of art and a landscape to research and learn from. I am one of these guys, who is obsessed and very precise with the details. Currently, I am sharpening my fundamentals and low-level knowledge and transitioning to the completely new landscape to expand my knowledge and vision in tech.
-
-To me, software is how authentic ideas become real — the medium that turns what's only imagined into something people can hold, use, and be changed by. That's the kind of work I want to keep building toward: not just functional, but game-changing.
-
-### Let's Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/maksim-kasyanchuk-01a19a2a9/">LinkedIn</a> ·
-  <a href="https://x.com/KasyanchukMaks">X</a>
-</p>
+ 
+### 🧭 About Me
+ 
+- 🎓 Pursuing a **B.Sc. in Computer Science** at the Lviv branch of **European University** (2023–2027), with a **Master's and eventually a PhD** on the horizon for the future
+- 🧑‍💻 Background in **Salesforce engineering** — ~2 years of commercial experience across different industries, which shaped a strong foundation in enterprise software and platform thinking
+- 🏗️ Aiming toward **Infrastructure & Distributed Systems engineering at Apple**, working across the ecosystem — macOS internals, developer tooling, Xcode, and native frameworks
+- 🧠 Core focus spans **deep computer science fundamentals**: algorithms & data structures, operating systems, computer architecture, networking, databases, concurrency, and distributed systems theory
+- 🚀 Long-term ambition: grow from backend/platform engineering into Staff/Principal scope, with **Distinguished Engineer** as a north-star
+- 🌐 Languages: Ukrainian (native), English (professional working proficiency)
+ 
+---
+ 
+### 🛠️ Tech Stack
+ 
+**Core Languages**
+ 
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell%20Script-121011?style=flat-square&logo=gnubash&logoColor=white)
+ 
+**Apple Platform**
+ 
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=macos&logoColor=white)
+ 
+**Systems & Infrastructure**
+ 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+ 
+**Enterprise / Salesforce Background**
+ 
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+ 
+---
+ 
+### 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=encodedq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=encodedq&layout=compact&theme=tokyonight&hide_border=true" />
+ 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=encodedq&theme=tokyonight&hide_border=true" />
+ 
+</div>
+ 
+<details>
+<summary>🏆 GitHub Trophies</summary>
+<br>
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=encodedq&theme=tokyonight&no-frame=true&row=1&column=7" />
+</div>
+</details>
+ 
+<div align="center">
+ 
+![Profile Views](https://komarev.com/ghpvc/?username=encodedq&color=0A66C2&style=flat-square&label=Profile+Views)
+ 
+</div>
+ 
+---
+ 
+### 📫 Connect With Me
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-kasianchuk-01a19a2a9/)
+[![X](https://img.shields.io/badge/X-KasyanchukMaks-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/KasyanchukMaks)
+ 
+<div align="center">
+ 
+*"Think Different."*
+ 
+</div>
+ 
