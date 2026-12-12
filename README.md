@@ -17,7 +17,6 @@
 - 🧑‍💻 Background in **Salesforce engineering** — ~2 years of commercial experience across different industries, which shaped a strong foundation in enterprise software and platform thinking
 - 🏗️ Aiming toward **Infrastructure & Distributed Systems engineering at Apple**, working across the ecosystem — macOS internals, developer tooling, Xcode, and native frameworks
 - 🧠 Core focus spans **deep computer science fundamentals**: algorithms & data structures, operating systems, computer architecture, networking, databases, concurrency, and distributed systems theory
-- 🚀 Long-term ambition: grow from backend/platform engineering into Staff/Principal scope, with **Distinguished Engineer** as a north-star
 - 🌐 Languages: Ukrainian (native), English (professional working proficiency)
  
 ---
